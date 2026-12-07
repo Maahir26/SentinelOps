@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-07T20:24:59.109930+00:00",
+  "python": "3.8.2",
+  "tests_run": 37,
+  "passed": 37,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "successful_executed_tests": true,
+  "live_endpoint_validation": true,
+  "browser_validation": true,
+  "browser_data": "Synthetic demo and replay fixtures",
+  "endpoint_validation_report": "evidence/lab-validation.json",
+  "continuous_manager_to_sentinelops_forwarding_verified": false
+}

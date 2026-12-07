@@ -1,0 +1,55 @@
+{
+  "id": 1,
+  "event_id": 1,
+  "rule_id": "EXEC-001",
+  "title": "Encoded PowerShell command",
+  "severity": "High",
+  "technique": "T1059.001",
+  "status": "Resolved",
+  "owner": "Demo analyst",
+  "resolution": "Expected activity from the synthetic training fixture.",
+  "updated": "2026-12-07T20:25:01.257659+00:00",
+  "event": {
+    "id": 1,
+    "ts": "2026-12-07T14:00:00.123456+00:00",
+    "received": "2026-12-07T20:25:00.265927+00:00",
+    "host": "FIXTURE-WIN01",
+    "account": "LAB\\fixture",
+    "kind": "process_create",
+    "source": "replay",
+    "external_id": "sysmon:1001:2026-12-07T14:00:00.123456+00:00",
+    "payload": {
+      "event_id": 1,
+      "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "command_line": "powershell.exe -NoProfile -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAnAEwAQQBCACcA",
+      "destination_ip": "",
+      "destination_hostname": "",
+      "sha256": "",
+      "target_filename": "",
+      "raw_xml": "<Event xmlns=\"http://schemas.microsoft.com/win/2004/08/events/event\"><System><Provider Name=\"Microsoft-Windows-Sysmon\"/><EventID>1</EventID><TimeCreated SystemTime=\"2026-12-07T14:00:00.1234567Z\"/><EventRecordID>1001</EventRecordID><Computer>FIXTURE-WIN01</Computer></System><EventData><Data Name=\"User\">LAB\\fixture</Data><Data Name=\"Image\">C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe</Data><Data Name=\"CommandLine\">powershell.exe -NoProfile -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAnAEwAQQBCACcA</Data></EventData></Event>\r\n"
+    }
+  },
+  "history": [
+    {
+      "id": 1,
+      "case_id": 1,
+      "ts": "2026-12-07T20:25:00.266927+00:00",
+      "action": "created",
+      "details": "{\"event_id\": 1, \"source\": \"replay\", \"indicator_matches\": []}"
+    },
+    {
+      "id": 8,
+      "case_id": 1,
+      "ts": "2026-12-07T20:25:01.145666+00:00",
+      "action": "triage",
+      "details": "{\"before\": {\"id\": 1, \"event_id\": 1, \"rule_id\": \"EXEC-001\", \"title\": \"Encoded PowerShell command\", \"severity\": \"High\", \"technique\": \"T1059.001\", \"status\": \"Open\", \"owner\": \"\", \"resolution\": \"\", \"updated\": \"2026-12-07T20:25:00.266927+00:00\"}, \"status\": \"Investigating\", \"owner\": \"Demo analyst\", \"note\": \"Reviewed the synthetic Sysmon process record.\", \"resolution\": \"\"}"
+    },
+    {
+      "id": 9,
+      "case_id": 1,
+      "ts": "2026-12-07T20:25:01.257659+00:00",
+      "action": "triage",
+      "details": "{\"before\": {\"id\": 1, \"event_id\": 1, \"rule_id\": \"EXEC-001\", \"title\": \"Encoded PowerShell command\", \"severity\": \"High\", \"technique\": \"T1059.001\", \"status\": \"Investigating\", \"owner\": \"Demo analyst\", \"resolution\": \"\", \"updated\": \"2026-12-07T20:25:01.143670+00:00\"}, \"status\": \"Resolved\", \"owner\": \"Demo analyst\", \"note\": \"\", \"resolution\": \"Expected activity from the synthetic training fixture.\"}"
+    }
+  ]
+}

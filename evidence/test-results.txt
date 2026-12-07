@@ -1,0 +1,42 @@
+test_fastapi_workflow (test_app.FastAPITests) ... ok
+test_api_workflow (test_core.APITests) ... ok
+test_authentication (test_core.APITests) ... ok
+test_host_and_origin (test_core.APITests) ... ok
+test_integration_replay_default (test_core.APITests) ... ok
+test_malformed_input (test_core.APITests) ... ok
+test_no_live_source_spoof_on_generic_endpoint (test_core.APITests) ... ok
+test_payload_limit (test_core.APITests) ... ok
+test_aggregate_not_limited_to_recent_cases (test_core.EngineTests) ... ok
+test_benign_powershell_no_alert (test_core.EngineTests) ... ok
+test_case_audit_and_resolution (test_core.EngineTests) ... ok
+test_concurrent_threshold (test_core.EngineTests) ... ok
+test_correlation_isolates_host_account_and_source (test_core.EngineTests) ... ok
+test_dedup (test_core.EngineTests) ... ok
+test_domain_and_hash_matching (test_core.EngineTests) ... ok
+test_encoded_powershell (test_core.EngineTests) ... ok
+test_event_time_window (test_core.EngineTests) ... ok
+test_expired_indicator_not_used (test_core.EngineTests) ... ok
+test_file_event (test_core.EngineTests) ... ok
+test_invalid_indicators (test_core.EngineTests) ... ok
+test_invalid_timestamp_and_input (test_core.EngineTests) ... ok
+test_invalid_xml (test_core.EngineTests) ... ok
+test_ip_indicator_and_evidence (test_core.EngineTests) ... ok
+test_missing_case (test_core.EngineTests) ... ok
+test_native_timestamp_formats_on_python38 (test_core.EngineTests) ... ok
+test_other_program_encoded_argument_no_alert (test_core.EngineTests) ... ok
+test_out_of_order_policy (test_core.EngineTests) ... ok
+test_persistence (test_core.EngineTests) ... ok
+test_suppression_expires (test_core.EngineTests) ... ok
+test_threshold_and_suppression (test_core.EngineTests) ... ok
+test_wazuh_normalization_and_threshold (test_core.EngineTests) ... ok
+test_wrong_provider (test_core.EngineTests) ... ok
+test_checkpoint_and_replay_label (test_forwarder.ForwarderTests) ... ok
+test_failure_does_not_advance (test_forwarder.ForwarderTests) ... ok
+test_nonlocal_destination_rejected (test_forwarder.ForwarderTests) ... ok
+test_partial_line_is_retained (test_forwarder.ForwarderTests) ... ok
+test_real_http_roundtrip (test_http.HTTPTests) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 2.503s
+
+OK

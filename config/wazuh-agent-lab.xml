@@ -1,0 +1,12 @@
+<!-- Merge within ossec_config on an enrolled Windows LAB guest only. -->
+<ossec_config>
+  <localfile>
+    <location>Microsoft-Windows-Sysmon/Operational</location>
+    <log_format>eventchannel</log_format>
+    <query>Event/System[(EventID=1 or EventID=3 or EventID=11)]</query>
+  </localfile>
+  <syscheck>
+    <disabled>no</disabled>
+    <directories realtime="yes">A:\SentinelOpsLab</directories>
+  </syscheck>
+</ossec_config>

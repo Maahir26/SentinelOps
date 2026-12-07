@@ -1,0 +1,19 @@
+{
+  "exercise": "Benign process and file activity in an isolated Windows VM",
+  "native_sysmon_event_ids": [
+    1,
+    11
+  ],
+  "wazuh_upstream_rule": "92057",
+  "wazuh_level": 12,
+  "wazuh_alert_matches_originating_sysmon_process_record": true,
+  "sentinelops_transport": "Offline replay over authenticated localhost HTTP",
+  "sentinelops_case_rules": [
+    "EXEC-001",
+    "FILE-001",
+    "WAZUH-001"
+  ],
+  "matching_alert_forwarded_once_and_checkpointed": true,
+  "continuous_manager_to_sentinelops_forwarding_verified": false,
+  "public_examples": "Dashboard screenshot and case export were recreated using synthetic fixtures."
+}

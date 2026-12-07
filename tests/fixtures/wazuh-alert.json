@@ -1,0 +1,1 @@
+{"id":"fixture-wazuh-1001","timestamp":"2026-12-07T14:01:00.123+0000","agent":{"id":"001","name":"FIXTURE-WIN01"},"rule":{"id":"100100","level":12,"description":"Fixture: encoded PowerShell behavior","mitre":{"id":["T1059.001"]}},"data":{"srcuser":"LAB\\fixture","dstip":"203.0.113.99"}}

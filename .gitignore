@@ -1,0 +1,13 @@
+.venv/
+.runtime/
+__pycache__/
+.pytest_cache/
+data/
+lab/
+*.db
+*.db-shm
+*.db-wal
+*.log
+.env
+.env.*
+node_modules/
